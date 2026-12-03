@@ -1,12 +1,5 @@
 # Python Programming Assignment 1 – B.Tech
 
-Python basics and data types. Each of the 50 exercises runs from the terminal with Python 3.9 or newer. No extra packages are required.
-
-```sh
-python Q01.py
-```
-
-Try Q02 with your name, roll number, and branch (Btech CSE). Q50 takes the same inputs. In Q42, the ID numbers can change between runs. Compare which IDs match.
 
 | Question | File | Exercise |
 | --- | --- | --- |
